@@ -1,0 +1,9 @@
+import type { PageServerLoad } from './$types';
+import { getInMemoryRepositories } from '$lib/repositories/repoFactory';
+
+export const load: PageServerLoad = async () => {
+	const repos = getInMemoryRepositories();
+	const patients = await repos.patient.findAll();
+	return { patients };
+};
+
