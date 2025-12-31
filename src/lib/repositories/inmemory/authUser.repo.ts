@@ -13,7 +13,7 @@ function seedDemoUsers() {
 	const adminUser: AuthUser = {
 		id: 'demo-admin-001',
 		email: 'admin@texasinfusion.example',
-		passwordHash: '$2a$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/X4.V2zPBKL5HqMO0i',
+		passwordHash: '$2b$12$mluyUYXR/QGCmhn/T3pCXuzWVyHfo6DrEUptsADIHHiLdPYU7Ul5e',
 		role: 'admin',
 		isActive: true,
 		createdAt: new Date(),
@@ -24,7 +24,7 @@ function seedDemoUsers() {
 	const nurseUser: AuthUser = {
 		id: 'demo-nurse-001',
 		email: 'nurse@texasinfusion.example',
-		passwordHash: '$2a$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/X4.V2zPBKL5HqMO0i',
+		passwordHash: '$2b$12$HHQ3VUNV8tQ9gF/8u6na/uFDavDpMDs3YPlUwqToL7b05SUekd9ru',
 		role: 'nurse',
 		isActive: true,
 		createdAt: new Date(),
@@ -35,7 +35,7 @@ function seedDemoUsers() {
 	const patientUser: AuthUser = {
 		id: 'demo-patient-001',
 		email: 'patient@texasinfusion.example',
-		passwordHash: '$2a$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/X4.V2zPBKL5HqMO0i',
+		passwordHash: '$2b$12$SK4nZa4TrB1nLjwXsg8bcudVWIWI1P2QPrrxmqWufrQ9AhxEP2q0S',
 		role: 'patient',
 		isActive: true,
 		createdAt: new Date(),

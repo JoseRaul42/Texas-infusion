@@ -124,6 +124,10 @@ export const policyRepo: PolicyRepository = {
 };
 
 export const attestationRepo: AttestationRepository = {
+	async findAll(): Promise<StaffAttestation[]> {
+		return Array.from(attestations.values());
+	},
+
 	async findByUserId(userId: string): Promise<StaffAttestation[]> {
 		return Array.from(attestations.values()).filter((a) => a.userId === userId);
 	},

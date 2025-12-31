@@ -222,6 +222,7 @@ export interface PolicyRepository {
 }
 
 export interface AttestationRepository {
+	findAll(): Promise<StaffAttestation[]>;
 	findByUserId(userId: string): Promise<StaffAttestation[]>;
 	findByPolicyId(policyId: string): Promise<StaffAttestation[]>;
 	create(userId: string, policyId: string, expiresAt?: Date): Promise<StaffAttestation>;

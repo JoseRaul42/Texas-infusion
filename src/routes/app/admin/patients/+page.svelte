@@ -56,7 +56,7 @@
 					<tr class="hover:bg-slate-50">
 						<td class="px-6 py-4 whitespace-nowrap">
 							<p class="font-medium text-slate-900">{patient.fullName}</p>
-							<p class="text-sm text-slate-500">{patient.address?.split(',')[0]}</p>
+							<p class="text-sm text-slate-500">{patient.address?.city}, {patient.address?.state}</p>
 						</td>
 						<td class="px-6 py-4 whitespace-nowrap">
 							<p class="text-sm text-slate-900">{patient.email}</p>

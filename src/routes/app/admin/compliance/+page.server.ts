@@ -5,7 +5,7 @@ export const load: PageServerLoad = async () => {
 	const repos = getInMemoryRepositories();
 	const [policies, attestations] = await Promise.all([
 		repos.policy.findAll(),
-		repos.staffAttestation.findAll()
+		repos.attestation.findAll()
 	]);
 
 	// Enhance policies with attestation counts
